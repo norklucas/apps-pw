@@ -1,9 +1,1 @@
-{
-  "forja": {
-    "versao": "3.1",
-    "url": "https://github.com/norklucas/apps-pw/releases/download/forja-v3.1/ForjaDeAtributos.exe",
-    "sha256": "9c77b3605c5706bfdbd503ba0b915834bfe5b982fd7c2c1829d54eae2b68a3e8",
-    "tamanho": 82336487,
-    "novidades": "O app agora avisa quando sai versão nova e se atualiza sozinho."
-  }
-}
+{}
