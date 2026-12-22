@@ -1,10 +1,10 @@
 {
   "forja": {
-    "versao": "3.3",
-    "url": "https://github.com/norklucas/apps-pw/releases/download/forja-v3.3/ForjaDeAtributos.exe",
-    "sha256": "da0c12df8e28ab4ecfedc179297cb2f9fd4d9a7a5c9e68478495e6e80d411628",
-    "tamanho": 82335771,
-    "novidades": "Agora aparece ao lado da versão se a Forja está atualizada."
+    "versao": "3.4",
+    "url": "https://github.com/norklucas/apps-pw/releases/download/forja-v3.4/ForjaDeAtributos.exe",
+    "sha256": "146b904da3c7ddb68eae0cfd195ee1af8ff387b6cf42fc0ad53e1d705be1b086",
+    "tamanho": 82351549,
+    "novidades": "login"
   },
   "meridiano": {
     "versao": "1.5",
