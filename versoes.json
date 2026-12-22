@@ -5,5 +5,12 @@
     "sha256": "da0c12df8e28ab4ecfedc179297cb2f9fd4d9a7a5c9e68478495e6e80d411628",
     "tamanho": 82335771,
     "novidades": "Agora aparece ao lado da versão se a Forja está atualizada."
+  },
+  "meridiano": {
+    "versao": "1.4",
+    "url": "https://github.com/norklucas/apps-pw/releases/download/meridiano-v1.4/Meridiano.exe",
+    "sha256": "b50243e671f65ec1a3d43e161c69608dec90f1dd741466131b8fabf455d22bfe",
+    "tamanho": 81748283,
+    "novidades": "apenas um app novo para meridiano"
   }
 }
