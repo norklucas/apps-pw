@@ -7,10 +7,10 @@
     "novidades": "Agora aparece ao lado da versão se a Forja está atualizada."
   },
   "meridiano": {
-    "versao": "1.4",
-    "url": "https://github.com/norklucas/apps-pw/releases/download/meridiano-v1.4/Meridiano.exe",
-    "sha256": "b50243e671f65ec1a3d43e161c69608dec90f1dd741466131b8fabf455d22bfe",
-    "tamanho": 81748283,
-    "novidades": "apenas um app novo para meridiano"
+    "versao": "1.5",
+    "url": "https://github.com/norklucas/apps-pw/releases/download/meridiano-v1.5/Meridiano.exe",
+    "sha256": "f1ef00bf55b1a21b4f9ac0759febec6ee690b9b2896c813b651bd0c6c8255fd8",
+    "tamanho": 81765922,
+    "novidades": "login"
   }
 }
